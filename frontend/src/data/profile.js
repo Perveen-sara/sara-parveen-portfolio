@@ -46,7 +46,7 @@ export const profile = {
       description: "A career-readiness platform designed to help students organize skills, track progress and move toward relevant opportunities.",
       tags: ["React", "Node.js", "Express", "MongoDB"],
       link: "",
-      github: "https://github.com/aliibakhtiyar"
+      github: "https://github.com/Perveen-sara"
     },
     {
       name: "Al-Zaika",
@@ -54,7 +54,7 @@ export const profile = {
       description: "An AI-powered restaurant experience with food recommendations and calorie-aware meal suggestions.",
       tags: ["React", "Node.js", "MongoDB", "OpenAI API"],
       link: "https://firstcoffeeee.netlify.app/",
-      github: "https://github.com/aliibakhtiyar"
+      github: "https://github.com/Perveen-sara"
     },
     {
       name: "UniSphere",
@@ -62,7 +62,7 @@ export const profile = {
       description: "A student-focused platform bringing learning, opportunities, community features and AI assistance together.",
       tags: ["React", "Full Stack", "AI", "Community"],
       link: "https://student-project-main-1.onrender.com/",
-      github: "https://github.com/aliibakhtiyar/student-project-main"
+      github: "https://github.com/Perveen-sara"
     },
     {
       name: "ATS Checker",
@@ -70,7 +70,7 @@ export const profile = {
       description: "A resume analysis tool that evaluates resume content against job requirements and helps identify improvement areas.",
       tags: ["Python", "Flask", "NLP", "APIs"],
       link: "",
-      github: "https://github.com/aliibakhtiyar"
+      github: "https://github.com/Perveen-sara"
     },
     {
       name: "Accessibility Object Recognition",
@@ -78,7 +78,7 @@ export const profile = {
       description: "A computer-vision prototype using YOLO to recognize objects and support accessibility-oriented use cases.",
       tags: ["Python", "YOLO", "Computer Vision"],
       link: "",
-      github: "https://github.com/aliibakhtiyar"
+      github: "https://github.com/Perveen-sara"
     },
     {
       name: "Fake News Detector",
@@ -86,7 +86,7 @@ export const profile = {
       description: "A text-classification project exploring machine learning techniques for identifying potentially misleading news content.",
       tags: ["Python", "Machine Learning", "NLP"],
       link: "",
-      github: "https://github.com/aliibakhtiyar"
+      github: "https://github.com/Perveen-sara"
     }
   ],
   achievements: [
